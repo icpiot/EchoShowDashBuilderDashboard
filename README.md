@@ -2,6 +2,8 @@
 
 This repository contains the Lovelace dashboard frontend for Echo Show Dash Builder.
 
+![Echo Show Dash Builder](icon.png)
+
 ## Installation
 
 1. In Home Assistant, open **Settings → Devices & services → Add integration**.
