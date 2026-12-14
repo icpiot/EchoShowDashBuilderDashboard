@@ -1,0 +1,8 @@
+{
+  "name": "Echo Show Dash Builder Dashboard",
+  "category": "plugin",
+  "filename": "echo-dashboard-card.js",
+  "content_in_root": true,
+  "render_readme": true,
+  "homeassistant": "2026.5.0"
+}
