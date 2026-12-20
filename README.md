@@ -6,11 +6,11 @@ This repository contains the Lovelace dashboard frontend for Echo Show Dash Buil
 
 ## Installation
 
-1. In Home Assistant, open **Settings → Marketplace → Custom repositories → Add from link**.
-2. Enter this repository URL:
-   `https://github.com/icpiot/EchoShowDashBuilderDashboard`
-3. Select **Dashboard**, add the repository, then install it from Marketplace.
-4. Reload Home Assistant when prompted.
-5. Install the separate **EchoShowDashBuilder** integration before opening **Settings → Devices & services → Add integration**. Then configure **Echo Dash Builder** there.
+Follow the [step-by-step installation guide](https://github.com/icpiot/EchoShowDashBuilder/blob/main/docs/INSTALLATION.md) for both packages.
 
-The backend integration stores the DashCast key securely as a password-protected configuration entry. The dashboard package contains only the frontend bundle and no credentials.
+1. In **Settings → Marketplace → Add from link**, add `https://github.com/icpiot/EchoShowDashBuilderDashboard`.
+2. In **Browse**, search for **Echo Show** and open **Echo Show Dash Builder Dashboard** (type **Dashboard**).
+3. Select **Install**, review the version, confirm **Install** and reload the browser when prompted.
+4. Continue with [the integration and DashCast setup](https://github.com/icpiot/EchoShowDashBuilder/blob/main/docs/INSTALLATION.md#2-install-the-integration).
+
+The dashboard package supplies the JavaScript resource. The integration creates the builder dashboard automatically.
